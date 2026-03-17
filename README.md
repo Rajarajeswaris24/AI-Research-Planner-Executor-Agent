@@ -101,6 +101,4 @@ streamlit run research_planner_executor_agent.py
 - [Gemini Models](https://ai.google.dev/gemini-api/docs/models)
 - [Google AI Studio](https://ai.google.dev/)
 
-## 📄 License
 
-Part of the [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) collection.
